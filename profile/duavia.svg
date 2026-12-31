@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="366" viewBox="0 0 1280 366" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Duavia · Information Exchange Layer. Define Once. Exchange both ways.</title>
+  <style>
+    @keyframes travel { to { stroke-dashoffset: -1000 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .out { animation: travel 7s linear infinite }
+      .in { animation: travel 8s linear infinite reverse }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="366" rx="24"/></clipPath>
+    <radialGradient id="sky" cx="77%" cy="50%" r="48%" gradientTransform="translate(0 -.65) scale(1 2.3)">
+      <stop stop-color="#153bac"/><stop offset=".45" stop-color="#0d1e53"/>
+      <stop offset="1" stop-color="#070e23"/>
+    </radialGradient>
+    <linearGradient id="ice">
+      <stop stop-color="#81a3ff"/><stop offset="1" stop-color="#8ae6ff"/>
+    </linearGradient>
+    <linearGradient id="current" gradientUnits="userSpaceOnUse" x1="535" x2="1310">
+      <stop stop-color="#2351fa" stop-opacity="0"/><stop offset=".28" stop-color="#3e73ff"/>
+      <stop offset=".53" stop-color="#85ecff"/><stop offset=".72" stop-color="#6ce1ff"/>
+      <stop offset="1" stop-color="#2a63fc"/>
+    </linearGradient>
+    <linearGradient id="face" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#99e9ff"/><stop offset=".16" stop-color="#458fff"/>
+      <stop offset=".53" stop-color="#234ffc"/><stop offset=".8" stop-color="#1742f8"/>
+      <stop offset="1" stop-color="#448dff"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1=".9" x2=".7" y2=".1">
+      <stop stop-color="#1f41eb"/><stop offset=".09" stop-color="#0e259e"/>
+      <stop offset=".36" stop-color="#072188"/><stop offset=".59" stop-color="#345eff"/>
+      <stop offset=".85" stop-color="#0d24ae"/><stop offset="1" stop-color="#53afff"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".57" stop-color="#e0f9ff"/><stop offset="1" stop-color="#83d8ff"/>
+    </linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#709bfa" opacity=".34"/>
+    </pattern>
+    <filter id="halo" x="-60%" y="-70%" width="220%" height="240%"><feGaussianBlur stdDeviation="19"/></filter>
+    <filter id="light" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="3"/></filter>
+    <path id="a" d="M491 -35C828 -66 654 217 960 192S1157 -18 1375 2" pathLength="1000"/>
+    <path id="b" d="M491 -27C805 -27 679 205 960 192S1182 16 1375 23" pathLength="1000"/>
+    <path id="c" d="M491 -19C782 12 704 193 960 192S1207 50 1375 44" pathLength="1000"/>
+    <path id="d" d="M491 -11C759 51 729 181 960 192S1232 84 1375 65" pathLength="1000"/>
+    <path id="e" d="M491 -3C736 90 754 169 960 192S1257 118 1375 86" pathLength="1000"/>
+    <g id="strands" stroke="url(#current)">
+      <use xlink:href="#a"/><use xlink:href="#b"/><use xlink:href="#c"/><use xlink:href="#d"/><use xlink:href="#e"/>
+    </g>
+    <g id="wave">
+      <use xlink:href="#c" stroke="url(#current)" stroke-width="42" opacity=".39" filter="url(#halo)"/>
+      <use xlink:href="#strands" opacity=".76"/>
+      <use xlink:href="#strands" y="-3" opacity=".6"/>
+      <use xlink:href="#strands" y="-6" opacity=".5"/>
+      <use xlink:href="#strands" y="-9" opacity=".4"/>
+      <use xlink:href="#strands" y="-12" opacity=".3"/>
+      <use xlink:href="#strands" y="-15" opacity=".2"/>
+    </g>
+    <g id="signal" stroke-linecap="round">
+      <use xlink:href="#b" stroke="#279bff" stroke-width="9" stroke-dasharray="58 142" filter="url(#light)"/>
+      <use xlink:href="#b" stroke="#81ecff" stroke-width="2.6" stroke-dasharray="58 142"/>
+      <use xlink:href="#b" stroke="white" stroke-width="4" stroke-dasharray="3 197"/>
+      <use xlink:href="#e" stroke="#77caff" stroke-width="2.2" stroke-dasharray="27 223" transform="translate(0 -8)"/>
+    </g>
+    <path id="mark" d="M3 3h16a18 18 0 0 1 0 36H3l6-8h10a10 10 0 0 0 0-20H3z"/>
+    <path id="arrow" d="M3 17h15v-4l8 8-8 8v-4H3z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="366" fill="url(#sky)"/>
+    <rect x="592" width="688" height="366" fill="url(#grid)"/>
+    <use xlink:href="#wave"/>
+    <use xlink:href="#wave" transform="translate(48 374) scale(1 -1)"/>
+    <use xlink:href="#signal" class="in"/>
+    <use xlink:href="#signal" class="out" transform="translate(48 374) scale(1 -1)"/>
+    <g transform="matrix(6.2 -1.17 0 6.1 848 70)" stroke-linejoin="round" stroke-width=".2">
+      <use xlink:href="#mark" fill="#126bff" filter="url(#light)"/>
+      <use xlink:href="#mark" x="4" y="4" fill="url(#edge)" stroke="#4b9aff"/>
+      <path d="M3 39l4 4h16a18 18 0 0 0 12.73-30.73l-4-4A18 18 0 0 1 19 39Z" fill="url(#edge)" stroke="#527bff"/>
+      <path d="M3 11l4 4h16a10 10 0 0 1 4.77 1.21A10 10 0 0 0 19 11Z" fill="#1431ba" stroke="#5486ff"/>
+      <use xlink:href="#mark" fill="url(#face)" stroke="#96deff"/>
+      <path d="M3 3h16a18 18 0 0 1 15.58 9" stroke="#edffff" stroke-width=".33"/>
+      <path d="M3 39h16a18 18 0 0 0 17-12" stroke="#50e5ff" stroke-width=".36"/>
+      <use xlink:href="#arrow" fill="#41caff" filter="url(#light)"/>
+      <use xlink:href="#arrow" x="2" y="2" fill="#217cff" stroke="#8ac4ff"/>
+      <path d="M3 25l2 2h13v-2zm15 4 2 2 8-8-2-2z" fill="#589fff" stroke="#8ac4ff"/>
+      <use xlink:href="#arrow" fill="url(#glass)" stroke="white"/>
+    </g>
+    <g transform="translate(66 0)">
+      <path d="M0 75h34l-8-8M34 87H0l8 8" stroke="#65c8ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="54" y="88" font-family="Consolas, monospace" font-size="21" letter-spacing="2.7" fill="#aecbff">INFORMATION EXCHANGE LAYER</text>
+      <g font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-3">
+        <text x="-3" y="190" fill="white">Define Once.</text>
+        <text x="-3" y="267" fill="url(#ice)">Exchange both ways.</text>
+      </g>
+    </g>
+  </g>
+</svg>
